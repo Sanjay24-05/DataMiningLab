@@ -23,9 +23,19 @@ The original `database.sqlite` (313 MB) is too large for GitHub, so it was expor
 - **`Football_Preprocessing.ipynb`**: run locally (Jupyter / VS Code) next to the `csv/` folder.
 - **`Football_Preprocessing_Colab.ipynb`**: open in Google Colab and upload `football_csv.zip` when the first cell asks for it.
 
-### Contents
+### Part 1 contents
 **a. Basic understanding of the data:** loading, DataFrame creation, head/tail, info, size, statistics, data types, unique values, null values, handling missing values (fill with zero / next / previous, plus mean and mode), and data integration with `merge`.
 
 **b. Binning:** equal width (`pd.cut`), equal frequency (`pd.qcut`), and `KBinsDiscretizer` (uniform / quantile / kmeans).
 
-Requirements: `pandas`, `numpy`, `matplotlib`, `scikit-learn`.
+### Part 2 – `Football_Preprocessing_Part2.ipynb`
+Runs locally or in Google Colab as is: if the `csv/` folder is missing, the first code cell clones this repo to get the data (no upload needed).
+
+- **a. Normalization:** Min-Max, Z-score and Robust Scaling (manual formula + sklearn).
+- **b. Chi-square test:** league vs match result, preferred foot vs rating level.
+- **c. Outlier analysis using IQR:** goals per match and player weight, with box plots.
+- **d. PCA:** 33 player skill attributes reduced to principal components.
+- **e. Histogram:** ratings, home vs away goals, multiple features.
+- **f. Sampling:** simple random (with/without replacement), systematic, stratified and cluster sampling.
+
+Requirements: `pandas`, `numpy`, `matplotlib`, `scikit-learn`, `scipy`.
