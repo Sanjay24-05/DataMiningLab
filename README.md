@@ -31,11 +31,11 @@ The original `database.sqlite` (313 MB) is too large for GitHub, so it was expor
 ### Part 2 – `Football_Preprocessing_Part2.ipynb`
 Runs locally or in Google Colab as is: if the `csv/` folder is missing, the first code cell clones this repo to get the data (no upload needed).
 
-- **a. Normalization:** Min-Max, Z-score and Robust Scaling (manual formula + sklearn).
-- **b. Chi-square test:** league vs match result, preferred foot vs rating level.
-- **c. Outlier analysis using IQR:** goals per match and player weight, with box plots.
-- **d. PCA:** 33 player skill attributes reduced to principal components.
-- **e. Histogram:** ratings, home vs away goals, multiple features.
-- **f. Sampling:** simple random (with/without replacement), systematic, stratified and cluster sampling.
+- **a. Normalization:** Min-Max, Z-score and Robust Scaling (sklearn).
+- **b. Chi-square test:** league vs match result.
+- **c. Outlier analysis using IQR:** total goals per match, with a box plot.
+- **d. PCA:** 16 player skill attributes reduced to 2 principal components.
+- **e. Histogram:** player ratings and goals per match.
+- **f. Sampling:** simple random, systematic and stratified sampling.
 
 Requirements: `pandas`, `numpy`, `matplotlib`, `scikit-learn`, `scipy`.
